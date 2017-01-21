@@ -1,4 +1,4 @@
-#How to use SSSPCReceiver
+#How to use the SSSPCReceiver
 * Grab a latest binary zip bundle from [Releases](https://github.com/alexs20/SSSPCReceiver/releases) section.
 * Unzip it.
 * On Linux run: java -jar pc-receiver-1.0.2.jar
